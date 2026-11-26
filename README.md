@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Do Viet Hoang — Software Engineer, co-founder at LIVENTO"></p>
+<p align="center"><img src="assets/hero.webp" width="100%" alt="Do Viet Hoang — Software Engineer, co-founder at LIVENTO"></p>
 
 <p align="center">
   <a href="#selected-work">Work</a> &nbsp;·&nbsp;
@@ -16,14 +16,14 @@ At LIVENTO, I work on the merchant studio, administrative tools and the services
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="LIVENTO.md"><img src="assets/livento.svg" width="100%" alt="LIVENTO — illustrative dashboard artwork"></a>
+<a href="LIVENTO.md"><img src="assets/livento.webp" width="100%" alt="LIVENTO — illustrative dashboard artwork"></a>
 <strong>LIVENTO</strong><br>
 Co-founder / Engineering<br><br>
 An AI live commerce platform for merchants. My work covers platform analytics, session orchestration and the web applications that support those workflows.<br><br>
 <a href="LIVENTO.md">Engineering case study</a> · <a href="https://studio.livento.id.vn/studio">Product</a>
 </td>
 <td width="50%" valign="top">
-<a href="LONGEVITY.md"><img src="assets/diet.svg" width="100%" alt="Longevity Diet — conceptual service diagram"></a>
+<a href="LONGEVITY.md"><img src="assets/diet.webp" width="100%" alt="Longevity Diet — conceptual service diagram"></a>
 <strong>Longevity Diet Companion</strong><br>
 Full-stack engineering / University project<br><br>
 A distributed .NET application for meal planning and wellness tracking, with an emphasis on identity and data integrity.<br><br>
@@ -31,6 +31,8 @@ A distributed .NET application for meal planning and wellness tracking, with an 
 </td>
 </tr>
 </table>
+
+<sub>Project covers are conceptual illustrations; any displayed interface metrics are fictional and do not represent live product performance.</sub>
 
 ### LIVENTO
 
@@ -58,11 +60,11 @@ The catalog work preserves recipe composition history when ingredient associatio
 
 [Technical case study](LONGEVITY.md) · [Public repository](https://github.com/YAHsaveme/FPTUSE_LongevityDiet)
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/divider.webp" width="100%" alt="">
 
 ## Technical background
 
-<img src="assets/toolkit.svg" width="100%" alt="Go, C#, Python, TypeScript, SQL, Docker, React and Git">
+<img src="assets/toolkit.webp" width="100%" alt="Go, C#, Python, TypeScript, SQL, Docker, React and Git">
 
 | Area | Tools and concepts I've worked with |
 | :--- | :--- |
@@ -86,6 +88,6 @@ Worked with an Agile/Scrum team on a coffee franchise management project. My wor
 
 Coursework and team projects in application development, databases and distributed systems.
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/divider.webp" width="100%" alt="">
 
 <sub>Do Viet Hoang · Ho Chi Minh City, Vietnam · <a href="https://github.com/YAHsaveme">GitHub</a></sub>
