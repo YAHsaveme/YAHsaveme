@@ -1,138 +1,88 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Do Viet Hoang — Software Engineer, Backend systems, Full-stack and AI products" width="100%">
+  <img src="assets/hero.svg" width="100%" alt="Do Viet Hoang — Software Engineer and LIVENTO co-founder">
 </p>
 
 <p align="center">
-  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#selected-engineering-work">Engineering experience</a> &nbsp;·&nbsp;
-  <a href="#technical-experience">Tech stack</a> &nbsp;·&nbsp;
-  <a href="#professional-experience">Experience</a> &nbsp;·&nbsp;
-  <a href="https://studio.livento.id.vn/studio">LIVENTO</a>
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#technical-toolkit">Technical toolkit</a> ·
+  <a href="#experience">Experience</a>
 </p>
 
-## About me
+I'm a software engineering student at FPT University in Ho Chi Minh City and a co-founder of LIVENTO. My work sits between backend services, data and the interfaces people use to get things done.
 
-I am a software engineering student at FPT University and co-founder of LIVENTO. Most of my work sits where product requirements meet backend services, data and the user interface. I like working on features end to end: understanding the business rule, agreeing on the API contract, implementing the user flow and testing what happens when something goes wrong.
+At LIVENTO, I've spent much of my time building the tools merchants and operators use, and working on the contracts that connect those tools to our AI runtime. I'm especially interested in distributed systems, databases and reliable service integration.
 
-I am particularly interested in distributed systems, data engineering and the practical problems of running AI-powered products.
-
-## Selected projects
+## Selected work
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="#livento--ai-livestream-commerce"><img src="assets/livento.svg" alt="LIVENTO — AI livestream commerce" width="100%"></a>
-      <p>Co-founder. Platform administration, commerce analytics, merchant studio and backend integration for AI-hosted livestreams.</p>
-      <a href="https://studio.livento.id.vn/studio">Product</a> · <a href="#livento--ai-livestream-commerce">Case study</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/YAHsaveme/ai-livestream-commerce-vn"><img src="assets/runtime.svg" alt="AI Runtime — voice and avatar control" width="100%"></a>
-      <p>Real-time Vietnamese AI host architecture with versioned APIs, renderer adapters and a separate media plane.</p>
-      <a href="https://github.com/YAHsaveme/ai-livestream-commerce-vn">Source &amp; architecture</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet"><img src="assets/diet.svg" alt="Longevity Diet — distributed .NET application" width="50%"></a>
-      <p>Distributed wellness application with secure identity, data provenance, service boundaries and audit history.</p>
-      <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet">Source</a> · <a href="#longevity-diet-companion">Case study</a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="LIVENTO.md"><img src="assets/livento.svg" width="100%" alt="LIVENTO — AI live commerce"></a>
+<p><strong>Co-founder / Engineering</strong></p>
+<p>Merchant studio, platform analytics, real-time session coordination and backend integration.</p>
+<a href="LIVENTO.md">Engineering case study</a> · <a href="https://studio.livento.id.vn/studio">Product</a>
+</td>
+<td width="50%" valign="top">
+<a href="LONGEVITY.md"><img src="assets/diet.svg" width="100%" alt="Longevity Diet — distributed .NET application"></a>
+<p><strong>Full-stack engineering / University project</strong></p>
+<p>Secure identity, data integrity, service boundaries and audit history.</p>
+<a href="LONGEVITY.md">Engineering case study</a> · <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet">Source code</a>
+</td>
+</tr>
 </table>
 
-## LIVENTO at a glance
+### LIVENTO — AI live commerce
 
-<p align="center"><img src="assets/evidence.svg" alt="10 selected merged PRs, 23 admin views retained, 425 of 425 visual checks passed, 48 of 48 hosted CI jobs passed" width="100%"></p>
+LIVENTO helps merchants prepare and operate AI-hosted livestreams. I work across its merchant studio, administrative platform and commerce backend.
 
-Recorded engineering evidence from selected merged pull requests. These figures describe individual verification runs, not production traffic or revenue.
+- **Platform administration.** Worked on Admin V2, from typed API contracts to revenue and transaction views, merchant analytics and operational monitoring. Missing metrics remain unavailable instead of displaying a misleading zero.
+- **Backend integration.** Contributed to Go services that enforce approved speech, session readiness and identity-bound start commands. A controlled integration test deliberately lost the first HTTP response; the retry still produced just one scheduled opening.
+- **Product delivery.** Worked on the mobile-first Studio, LIVO assistant and admin navigation redesign, while preserving existing checkout behavior and service contracts.
 
-
-
-## Selected engineering work
-
-### LIVENTO — AI livestream commerce
-
-**Co-founder / Software Engineering & System Architecture | 2026**
-
-LIVENTO is a Vietnamese live-commerce product designed to help merchants prepare and operate AI-hosted livestreams. It brings together a merchant studio, an administrative platform, commerce services and a real-time AI runtime. I have worked on both the business-facing application and backend integration, with a substantial focus on platform administration, analytics and session orchestration.
-
-#### Platform administration and business analytics
-
-- Owned frontend work for Platform Admin V2, connecting typed read APIs to revenue, transactions, customer and merchant activity, feedback, support, operational monitoring and audit views.
-- Worked on the analytics experience from metric definitions and date-range filters to pagination, asynchronous request handling, loading and error states. Unavailable data stays unavailable rather than appearing as a fabricated zero.
-- Kept merchant and administrator sessions separate, restricted customer information in browser views and implemented consent-aware product analytics. Development preview data is isolated from production API traffic.
-- Reorganized navigation into seven business-oriented groups while retaining 23 existing admin views. The redesign supports desktop, tablet and mobile navigation, keyboard interaction, light and dark themes and accessible data presentation.
-
-#### Backend and real-time AI integration
-
-- Contributed to Go services coordinating the commerce platform with the AI runtime. Worked on approved speech content, session readiness, authorization and the conditions under which an autonomous session may start.
-- Helped implement identity-bound session commands and idempotent retries. In integration testing, a deliberately lost HTTP response could be retried without scheduling a second opening.
-- Worked on Facebook Live readiness and lifecycle guards backed by persistent state. The changes separate a prepared session from a session that is actually live, and avoid treating a successful control-plane response as proof of media delivery.
-- Maintained cross-repository API and event contracts, including compatibility between the web application, commerce backend and AI runtime. Contributed to payment configuration changes with backward compatibility and disabled-by-default provider settings.
-
-#### Merchant-facing product and frontend delivery
-
-- Delivered mobile-first improvements across the public website and merchant studio, including the LIVO assistant, responsive navigation, product workflows and Facebook preparation screens.
-- Worked on the website's media delivery, accessible controls and consistent branding. Preserved existing checkout behavior and business workflows while shipping UI changes independently of backend releases.
-- Used regression tests, browser checks, production builds and code review to catch contract drift, layout issues and unintended changes to authentication or payments.
-
-#### Engineering evidence
-
-These are recorded results from merged pull requests under my GitHub account. Test counts describe individual verification runs, not customer usage or production uptime.
-
-| Work | Recorded verification |
+| Selected engineering evidence | Recorded result |
 | :--- | :--- |
-| Commercial analytics dashboard | 142/142 Studio tests and 209/209 API-client tests passed |
-| Platform Admin V2 | 279/279 visual scenarios passed, including responsive and accessibility checks |
-| Autonomous session start | 48/48 hosted CI jobs passed; real Go-to-runtime HTTP integration tested |
-| Mobile-first Studio and LIVO | 14/14 integration tests and 76/76 release UI tests passed |
-| Admin navigation and media-order redesign | 23 views preserved; 425/425 visual scenarios passed in documented verification |
+| Admin V2 frontend | 279/279 visual scenarios passed |
+| Autonomous session start | 48/48 hosted CI jobs passed |
+| Admin navigation redesign | 23 views retained; 425/425 visual scenarios passed in documented QA |
 
-The core commerce repositories are private. The [public AI runtime repository](https://github.com/YAHsaveme/ai-livestream-commerce-vn) provides a technical reference for the architecture: a Python/FastAPI control plane, versioned HTTP and WebSocket interfaces, provider adapters and a separate WebRTC/LiveKit media plane. Some self-hosted and live-media paths remain under development; local or simulated test results are not claims of production-scale performance.
+These are results from individual team changes, not production traffic or revenue. The core commerce repositories are private.
 
-### [Longevity Diet Companion](https://github.com/YAHsaveme/FPTUSE_LongevityDiet)
+[Read the case study](LIVENTO.md) · [Explore the public AI runtime](https://github.com/YAHsaveme/ai-livestream-commerce-vn)
 
-**Full-stack engineering / Academic team project | 2026**
+### Longevity Diet Companion
 
-A distributed .NET wellness application for meal planning, dietary preferences, allergy-aware recommendations and habit tracking. My main responsibilities were identity and authentication, profile and onboarding, integration quality and architectural consistency.
+A distributed .NET application for meal planning and wellness tracking. My main responsibilities were authentication, profile and onboarding, integration quality and architectural consistency. I also contributed to catalog administration and historical data retention.
 
-- Worked across React/TypeScript, ASP.NET Core services, EF Core and SQL Server. Implemented JWT-based access, rotating refresh sessions, protected routes and account workflows.
-- Contributed to catalog and recipe administration, safe soft deletion, immutable composition history, paginated audit records and server-confirmed logout.
-- Worked with gRPC, Redis Streams, optional RabbitMQ, Docker Compose and service boundaries documented through architecture decision records and C4-style diagrams.
-- Kept recommendation rules and safety constraints separate from AI-generated explanations. The application is a wellness/education project, not a medical device.
+The public repository includes architecture documentation, implementation and tests. [PR #84](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/84) records 233 passing .NET tests, including archive/restore and revision immutability checks.
 
-A documented [catalog history change](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/84) includes **233 passing .NET tests**. The [session security change](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/83) includes **230 passing .NET tests and 84 passing frontend/Node tests**, covering throttling, token revocation and logout failure handling. These are project verification results from the respective changes.
+[Read the case study](LONGEVITY.md) · [Browse the source](https://github.com/YAHsaveme/FPTUSE_LongevityDiet)
 
-[Source code and architecture](https://github.com/YAHsaveme/FPTUSE_LongevityDiet) · [Pull requests](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pulls?q=is%3Apr+author%3AYAHsaveme)
+## Technical toolkit
 
----
-
-## Technical experience
-
-| Area | Tools and practices |
+| Area | Technologies |
 | :--- | :--- |
 | Languages | C#, Go, Python, TypeScript, JavaScript, SQL |
-| Backend | ASP.NET Core, FastAPI, REST, gRPC, WebSockets, API contracts, authentication |
-| Frontend | React, Next.js, Vite, SCSS, responsive UI, accessibility |
-| Data & messaging | SQL Server, PostgreSQL, EF Core, Redis Streams, RabbitMQ, schema and migration design |
-| AI & real-time systems | LLM/TTS/avatar provider integration, LiveKit, WebRTC, session orchestration |
-| Delivery & testing | Git, GitHub Actions, Docker Compose, unit and integration tests, Playwright, security scanning, code review |
+| Backend | ASP.NET Core, FastAPI, REST, gRPC, WebSockets |
+| Data & messaging | SQL Server, PostgreSQL, EF Core, Redis Streams, RabbitMQ |
+| Frontend | React, Next.js, Vite |
+| Real-time AI | LLM/TTS/avatar integration, LiveKit, WebRTC |
+| Delivery | Git, GitHub Actions, Docker Compose, Playwright, unit and integration testing |
 
-## Professional experience
+## Experience
+
+**LIVENTO — Co-founder / Engineering** · 2026
+
+Product development and cross-repository integration for an AI commerce platform.
 
 **FPT Software Academy — Software Development Intern**
 
-Worked on a coffee franchise management project in an Agile/Scrum team. My work involved React and TypeScript frontend development, integration with backend services and collaboration through a microservices-oriented project structure.
+Worked with an Agile/Scrum team on a coffee franchise management project, developing React and TypeScript interfaces and integrating backend services.
 
-## How I work
+**FPT University — Software Engineering**
 
-I prefer clear business rules and small, reviewable changes. Before merging, I want to know which contracts changed, which tests ran and what remains unverified. For security-sensitive or data-changing work, I pay particular attention to permissions, failure paths, migration safety and retries.
-
-I use AI-assisted development tools where they help, but I treat generated code as code that still needs review, tests and ownership. A passing build is useful; it does not replace an integration test or evidence that a real user can complete the workflow.
-
-I am continuing to deepen my knowledge of backend engineering, database systems and data pipelines, especially the reliability and observability of systems that depend on asynchronous processing.
+Coursework and team projects in application development, databases and distributed systems.
 
 ---
 
-*The public repositories above represent selected work. Some commercial code and project materials remain private.*
+I care about what happens outside the happy path: failed requests, stale data, access control, retries and changes to existing contracts. I use AI-assisted development tools alongside code review and testing.
 
