@@ -10,7 +10,7 @@ The core commerce repositories are private. This page describes selected enginee
 
 ## Platform administration
 
-The first question I had to address in the administrative interface was what an operator should actually be able to see. A revenue dashboard is useful only if the values are correctly defined, the time ranges are consistent and the interface distinguishes missing data from zero.
+The administrative interface needed to show useful business metrics without exposing customer records. Revenue figures also needed consistent date ranges and a clear distinction between missing data and zero.
 
 I worked on Admin V2, connecting typed read APIs to revenue, transactions, merchant and customer analytics, feedback, support and operational views. The frontend work included date-range filters, pagination, loading and failure states, and safeguards against an older response replacing a more recent request.
 
@@ -30,7 +30,7 @@ An AI livestream is coordinated across multiple services. A response accepting a
 
 I contributed to the Go integration services for approved speech, session readiness and identity-bound startup. The command must belong to the correct session and runtime generation, and the content and dependencies must be ready.
 
-One of the more useful integration tests deliberately lost the first HTTP response. The retry had to reuse the same command identity, and the runtime had to schedule exactly one opening. The test covered delayed first-live evidence too, although it did not establish actual Facebook viewer receipt.
+A controlled integration test deliberately lost the first HTTP response. The retry had to reuse the same command identity, and the runtime had to schedule exactly one opening. The test covered delayed first-live evidence too, although it did not establish actual Facebook viewer receipt.
 
 API PR #12 recorded 48/48 successful hosted CI jobs. Related work in API PRs #11 and #24 addressed approved-speech binding and Facebook session lifecycle guards.
 
@@ -60,6 +60,6 @@ Some self-hosted and live-media paths remain under development. The [public repo
 
 ## Verification notes
 
-The figures above are recorded results from selected team changes under my GitHub account. They are not estimates of customer adoption, uptime or revenue. The development workflow included AI-assisted tools, code review and testing.
+The figures above are recorded results from selected team changes under my GitHub account. They are not estimates of customer adoption, uptime or revenue. The development workflow included AI-assisted tools, code review and testing. PR ownership and team QA do not establish individual authorship of every implementation detail.
 
 [Return to profile](README.md)

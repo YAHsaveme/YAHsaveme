@@ -9,7 +9,7 @@
 
 I'm a software engineering student at FPT University and a co-founder of LIVENTO, an AI live commerce product based in Vietnam.
 
-At LIVENTO, I work on the software behind a livestream: the merchant studio, the platform's administrative tools, and the services that coordinate a session with our AI runtime. I have a particular interest in backend engineering, databases and distributed systems. Much of what I've learned has come from working through integration problems in a real team codebase.
+At LIVENTO, I work on the merchant studio, administrative tools and the services that coordinate livestream sessions with our AI runtime. I'm interested in backend engineering, databases and distributed systems, particularly the problems that arise when several services need to agree on application state.
 
 ## Selected work
 
@@ -34,11 +34,11 @@ A distributed .NET application for meal planning and wellness tracking, with an 
 
 ### LIVENTO
 
-**Platform administration.** I worked on Admin V2, connecting revenue, transaction, merchant and operational data to the administrative interface. One detail I paid attention to was how the system handles missing metrics: if the backend cannot supply a value, the UI must not imply that the value is zero. I also worked on pagination, date filters, request ordering and isolation between operator and merchant sessions.
+**Platform administration.** I worked on Admin V2, connecting revenue, transaction, merchant and operational data to the administrative interface. The interface distinguishes an unavailable metric from a measured zero. I also worked on pagination, date filters, request ordering and isolation between operator and merchant sessions.
 
-**Session orchestration.** On the backend, I contributed to Go services for approved speech, runtime readiness and identity-bound start commands. We tested a failure where the first HTTP response was lost. The retry had to preserve the original command identity and schedule only one opening.
+**Session orchestration.** On the backend, I contributed to Go services for approved speech, runtime readiness and identity-bound start commands. A controlled integration test exercised a lost HTTP response: retrying with the same command identity scheduled one opening, not two.
 
-**Product delivery.** My frontend work includes mobile-first Studio changes, the LIVO assistant and administrative navigation. In one redesign we kept all 23 existing admin views and their permissions while reorganizing the interface. The work also required keeping existing checkout behavior compatible with the backend.
+**Product delivery.** My frontend work includes mobile-first Studio changes, the LIVO assistant and administrative navigation. The navigation redesign retained 23 existing admin views, their routes and permissions. The work also required keeping existing checkout behavior compatible with the backend.
 
 | Selected change | Recorded QA result |
 | :--- | :--- |
@@ -46,7 +46,7 @@ A distributed .NET application for meal planning and wellness tracking, with an 
 | Autonomous session start | 48/48 hosted CI jobs |
 | Admin navigation redesign | 425/425 visual scenarios |
 
-These figures are from individual team verification runs recorded in merged PRs. The commercial repositories are private; the public [AI runtime repository](https://github.com/YAHsaveme/ai-livestream-commerce-vn) documents part of the underlying architecture.
+These are team QA results documented in selected merged PRs, not production performance metrics. The commercial repositories are private; the public [AI runtime repository](https://github.com/YAHsaveme/ai-livestream-commerce-vn) documents part of the underlying architecture.
 
 [More about my work at LIVENTO](LIVENTO.md)
 
@@ -54,7 +54,7 @@ These figures are from individual team verification runs recorded in merged PRs.
 
 My primary responsibility was identity, profile and onboarding, together with integration quality. I also worked on catalog administration and historical data retention.
 
-For example, removing a recipe ingredient association should not erase its history. The catalog changes preserve old composition revisions, support restoration and restrict what normal reads can return. [PR #84](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/84) documents 233 passing .NET tests for the corresponding change, including archive/restore and immutability checks.
+The catalog work preserves recipe composition history when ingredient associations are archived and allows archived associations to be restored without exposing them in normal reads. [PR #84](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/84) documents 233 passing .NET tests for the corresponding change, including archive/restore and immutability checks.
 
 [Technical case study](LONGEVITY.md) · [Public repository](https://github.com/YAHsaveme/FPTUSE_LongevityDiet)
 

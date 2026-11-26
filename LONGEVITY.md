@@ -10,7 +10,7 @@ Longevity Diet Companion is a distributed .NET application for meal planning, di
 
 I worked on JWT access, rotating refresh sessions, protected routes and account workflows.
 
-During testing, we encountered a problem with the rate-limit configuration: credential attempts, refresh requests and revocation shared the same request budget. A burst of login traffic could interfere with an otherwise legitimate refresh or logout.
+The session-security PR addressed a shared rate-limit budget for credential attempts, refresh requests and revocation. A burst of login traffic could interfere with an otherwise legitimate refresh or logout.
 
 The related change separated bounded rate-limit policies and made logout depend on server-confirmed revocation. If revocation fails, the interface must not tell the user that sign-out succeeded.
 
