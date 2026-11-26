@@ -4,52 +4,62 @@
 
 [Profile](README.md) · [Product](https://studio.livento.id.vn/studio) · [Public AI runtime](https://github.com/YAHsaveme/ai-livestream-commerce-vn)
 
-LIVENTO helps merchants prepare and operate AI-hosted livestreams. My work spans the platform administration interface, merchant studio and integration between the commerce backend and AI runtime. The core commercial repositories are private.
+LIVENTO helps merchants prepare and operate AI-hosted livestreams. The work I've been involved in spans the merchant studio, the platform administration interface and integration between the commerce backend and the AI runtime.
 
-## Platform administration and analytics
+The core commerce repositories are private. This page describes selected engineering contributions without publishing merchant records or internal configuration.
 
-The goal was to give operators a useful view of the business without exposing individual customer records or presenting missing metrics as measured zeroes.
+## Platform administration
 
-I worked on Admin V2, connecting typed API responses to revenue, transactions, merchant activity, feedback, support, operational monitoring and audit views. My contributions covered date-range filters, pagination, asynchronous requests and explicit loading, empty and failure states. Operator and merchant sessions remain separate, and development preview data is isolated from production transport.
+The first question I had to address in the administrative interface was what an operator should actually be able to see. A revenue dashboard is useful only if the values are correctly defined, the time ranges are consistent and the interface distinguishes missing data from zero.
 
-In a subsequent redesign, we reorganized navigation into seven groups while retaining all 23 existing views, their routes, permissions and actions. The interface supports desktop, tablet and mobile layouts, keyboard navigation and light/dark themes.
+I worked on Admin V2, connecting typed read APIs to revenue, transactions, merchant and customer analytics, feedback, support and operational views. The frontend work included date-range filters, pagination, loading and failure states, and safeguards against an older response replacing a more recent request.
 
-| Selected PR | Recorded verification |
+Operator credentials remain separate from merchant sessions. The interface uses aggregate information rather than exposing individual customer records. Development preview data is also kept separate from production API traffic.
+
+A later redesign grouped navigation into seven business areas. We retained all 23 existing administrative views, their permissions and actions, and adapted the navigation for desktop, tablet and mobile. The documented QA covered themes, keyboard interaction, responsiveness and failure states.
+
+| Change | Recorded verification |
 | :--- | :--- |
-| Web #51 — Commercial dashboard | 142 Studio and 209 API-client tests passed |
-| Web #68 — Admin V2 | 279/279 visual scenarios passed |
-| Web #188 — Navigation redesign | 425/425 visual scenarios passed in documented QA |
+| Commercial dashboard — Web PR #51 | 142 Studio and 209 API-client tests passed |
+| Platform Admin V2 — Web PR #68 | 279/279 visual scenarios passed |
+| Admin navigation — Web PR #188 | 425/425 visual scenarios passed in documented QA |
 
-## Session orchestration and backend integration
+## Making livestream startup safe to retry
 
-Starting a livestream requires multiple services to agree on session identity, content approval and runtime readiness. An accepted HTTP command does not mean a viewer is already receiving media.
+An AI livestream is coordinated across multiple services. A response accepting a start command is not evidence that a viewer is already receiving the stream.
 
-I contributed to Go services that enforce approved speech, authorization and identity-bound start commands. Deterministic command identities support retries. In a controlled Go-to-runtime integration test, the first response was deliberately lost; repeating the request still produced exactly one scheduled opening. Delayed first-live evidence was also covered, without claiming actual Facebook viewer receipt.
+I contributed to the Go integration services for approved speech, session readiness and identity-bound startup. The command must belong to the correct session and runtime generation, and the content and dependencies must be ready.
 
-Related work covered Facebook lifecycle guards, API and event contracts, and backward-compatible payment configuration. Existing checkout remained independent of new provider capabilities.
+One of the more useful integration tests deliberately lost the first HTTP response. The retry had to reuse the same command identity, and the runtime had to schedule exactly one opening. The test covered delayed first-live evidence too, although it did not establish actual Facebook viewer receipt.
 
-API PR #12 recorded 48/48 successful hosted CI jobs. API PRs #11, #24 and #145 cover related changes.
+API PR #12 recorded 48/48 successful hosted CI jobs. Related work in API PRs #11 and #24 addressed approved-speech binding and Facebook session lifecycle guards.
 
-## Merchant studio and web delivery
+## Merchant studio and compatibility
 
-I contributed mobile-first navigation, the LIVO assistant, public-site media and guided Facebook preparation. One practical constraint was shipping independent UI improvements without breaking existing checkout.
+The merchant-facing changes included mobile-first navigation, the LIVO assistant, guided Facebook preparation and public-site media delivery.
 
-Web PR #134 retained legacy PayOS checkout and recorded 14/14 integration tests and 76/76 release UI tests passing locally. Web PR #113 recorded local build and release checks, including 22/22 public media assets returning HTTP 200. Its historical hosted CI was blocked before execution and is not counted as a hosted pass.
+A practical constraint was that the interface needed to improve without breaking the existing commerce backend. The mobile-first change retained legacy PayOS checkout rather than coupling the UI release to new payment capabilities. Related API configuration work left payment providers disabled until explicitly configured.
 
-## Public AI runtime architecture
+Web PR #134 recorded 14/14 integration tests and 76/76 release UI tests passing locally. Web PR #113 recorded successful local release checks and 22/22 tracked media assets returning HTTP 200. Its hosted CI was blocked before execution, so that run is not counted as a hosted pass.
+
+## AI runtime: control and media
+
+The public AI runtime repository describes a two-plane architecture:
 
 ```mermaid
 flowchart LR
-    Browser -->|HTTP / WebSocket| API[FastAPI control plane]
-    API -->|Provider adapter| Renderer[Avatar renderer]
-    Renderer --> Media[LiveKit / WebRTC]
-    Media -->|Media stream| Browser
+    B[Browser] -->|HTTP and WebSocket| A[FastAPI control plane]
+    A -->|Provider adapter| R[Avatar renderer]
+    R --> M[LiveKit / WebRTC]
+    M -->|Media stream| B
 ```
 
-The public runtime documents a two-plane design: the control API coordinates sessions and providers, while media follows a separate path. This keeps media traffic out of the control API and allows provider adapters to evolve behind defined interfaces. Some self-hosted and live-media paths remain under development.
+The control API coordinates session lifecycle and provider operations. The media follows a separate path rather than passing through the control API. That distinction matters when reasoning about readiness, retries and whether a user is actually receiving media.
 
-## Evidence and boundaries
+Some self-hosted and live-media paths remain under development. The [public repository](https://github.com/YAHsaveme/ai-livestream-commerce-vn) describes these boundaries.
 
-These figures describe individual team verification runs from selected changes under my GitHub account, not revenue, customer adoption or production uptime. AI-assisted development was part of the workflow alongside review and testing.
+## Verification notes
+
+The figures above are recorded results from selected team changes under my GitHub account. They are not estimates of customer adoption, uptime or revenue. The development workflow included AI-assisted tools, code review and testing.
 
 [Return to profile](README.md)
