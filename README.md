@@ -1,16 +1,57 @@
-# Do Viet Hoang
+<p align="center">
+  <img src="assets/hero.svg" alt="Do Viet Hoang — Software Engineer, Backend systems, Full-stack and AI products" width="100%">
+</p>
 
-**Software Engineer | Full-stack & Backend Systems | AI Product Engineering**
+<p align="center">
+  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#selected-engineering-work">Engineering experience</a> &nbsp;·&nbsp;
+  <a href="#technical-experience">Tech stack</a> &nbsp;·&nbsp;
+  <a href="#professional-experience">Experience</a> &nbsp;·&nbsp;
+  <a href="https://studio.livento.id.vn/studio">LIVENTO</a>
+</p>
 
-Ho Chi Minh City, Vietnam · FPT University
+## About me
 
-[AI runtime](https://github.com/YAHsaveme/ai-livestream-commerce-vn) · [Longevity Diet Companion](https://github.com/YAHsaveme/FPTUSE_LongevityDiet) · [LIVENTO Studio](https://studio.livento.id.vn/studio)
+I am a software engineering student at FPT University and co-founder of LIVENTO. Most of my work sits where product requirements meet backend services, data and the user interface. I like working on features end to end: understanding the business rule, agreeing on the API contract, implementing the user flow and testing what happens when something goes wrong.
 
-I am a software engineering student and co-founder of LIVENTO. Most of my work sits where product requirements meet backend services, data and the user interface. I like working on features end to end: understanding the business rule, agreeing on the API contract, implementing the user flow and testing what happens when something goes wrong.
+I am particularly interested in distributed systems, data engineering and the practical problems of running AI-powered products.
 
-I am particularly interested in distributed systems, data engineering and the practical problems of running AI-powered products. My experience includes building software in small teams, reviewing changes across repositories and maintaining existing functionality while introducing new features.
+## Selected projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="#livento--ai-livestream-commerce"><img src="assets/livento.svg" alt="LIVENTO — AI livestream commerce" width="100%"></a>
+      <p>Co-founder. Platform administration, commerce analytics, merchant studio and backend integration for AI-hosted livestreams.</p>
+      <a href="https://studio.livento.id.vn/studio">Product</a> · <a href="#livento--ai-livestream-commerce">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YAHsaveme/ai-livestream-commerce-vn"><img src="assets/runtime.svg" alt="AI Runtime — voice and avatar control" width="100%"></a>
+      <p>Real-time Vietnamese AI host architecture with versioned APIs, renderer adapters and a separate media plane.</p>
+      <a href="https://github.com/YAHsaveme/ai-livestream-commerce-vn">Source &amp; architecture</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet"><img src="assets/diet.svg" alt="Longevity Diet — distributed .NET application" width="100%"></a>
+      <p>Distributed wellness application with secure identity, data provenance, service boundaries and audit history.</p>
+      <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet">Source</a> · <a href="#longevity-diet-companion">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://banyan-base-airisers.netlify.app/"><img src="assets/banyan.svg" alt="Banyan Base — interactive 3D mission trainer" width="100%"></a>
+      <p>NASA Space Apps team project. Browser-based 3D environments, asset integration and animation.</p>
+      <a href="https://banyan-base-airisers.netlify.app/">Play demo</a> · <a href="#banyan-base--nasa-space-apps-challenge">Case study</a>
+    </td>
+  </tr>
+</table>
+
+## LIVENTO at a glance
+
+<p align="center"><img src="assets/evidence.svg" alt="10 selected merged PRs, 23 admin views retained, 425 of 425 visual checks passed, 48 of 48 hosted CI jobs passed" width="100%"></p>
+
+Recorded engineering evidence from selected merged pull requests. These figures describe individual verification runs, not production traffic or revenue.
+
+
 
 ## Selected engineering work
 
