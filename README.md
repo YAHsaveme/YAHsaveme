@@ -32,15 +32,10 @@ I am particularly interested in distributed systems, data engineering and the pr
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet"><img src="assets/diet.svg" alt="Longevity Diet — distributed .NET application" width="100%"></a>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet"><img src="assets/diet.svg" alt="Longevity Diet — distributed .NET application" width="50%"></a>
       <p>Distributed wellness application with secure identity, data provenance, service boundaries and audit history.</p>
       <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet">Source</a> · <a href="#longevity-diet-companion">Case study</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://banyan-base-airisers.netlify.app/"><img src="assets/banyan.svg" alt="Banyan Base — interactive 3D mission trainer" width="100%"></a>
-      <p>NASA Space Apps team project. Browser-based 3D environments, asset integration and animation.</p>
-      <a href="https://banyan-base-airisers.netlify.app/">Play demo</a> · <a href="#banyan-base--nasa-space-apps-challenge">Case study</a>
     </td>
   </tr>
 </table>
@@ -109,20 +104,6 @@ A distributed .NET wellness application for meal planning, dietary preferences, 
 A documented [catalog history change](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/84) includes **233 passing .NET tests**. The [session security change](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/83) includes **230 passing .NET tests and 84 passing frontend/Node tests**, covering throttling, token revocation and logout failure handling. These are project verification results from the respective changes.
 
 [Source code and architecture](https://github.com/YAHsaveme/FPTUSE_LongevityDiet) · [Pull requests](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pulls?q=is%3Apr+author%3AYAHsaveme)
-
-### Waterbus System
-
-**Team project / Integration and pull-request review | 2026**
-
-A waterbus booking and operations system. My work involved reviewing changes to identity, route and sightseeing rules, station/scanner workflows and boarding responsibilities. I focused on keeping business rules consistent across services, checking SQL Server integration tests and coordinating fixes before merging changes.
-
-### Banyan Base — NASA Space Apps Challenge
-
-**Team member, interactive 3D development | 2026**
-
-Contributed to a browser-based junior astronaut mission trainer. My work centered on 3D environments, asset integration, animation and interface refinement using Three.js and GLB models. I gained experience balancing visual quality with browser performance, mobile usability and multilingual game content.
-
-[Project demo](https://banyan-base-airisers.netlify.app/)
 
 ---
 
