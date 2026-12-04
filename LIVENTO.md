@@ -2,11 +2,26 @@
 
 **Co-founder / Software Engineering · 2026**
 
-[Profile](README.md) · [Product](https://studio.livento.id.vn/studio) · [Public AI runtime](https://github.com/YAHsaveme/ai-livestream-commerce-vn)
+[Profile](README.md) · [Product](https://studio.livento.id.vn/studio) · [Public AI runtime](https://github.com/justHman/ai-livestream-commerce-vn)
 
 LIVENTO helps merchants prepare and operate AI-hosted livestreams. The work I've been involved in spans the merchant studio, the platform administration interface and integration between the commerce backend and the AI runtime.
 
-The core commerce repositories are private. This page describes selected engineering contributions without publishing merchant records or internal configuration.
+The public commerce repositories are available as [Backend](https://github.com/YAHsaveme/Livento-API), [Frontend](https://github.com/YAHsaveme/Livento-Web) and [AI Runtime](https://github.com/justHman/ai-livestream-commerce-vn). This page describes selected contributions without publishing merchant records or internal configuration.
+
+
+![Conceptual LIVENTO service orchestration](assets/engineering-livento.svg)
+
+## Infrastructure and release integration
+
+I coordinated release integration across Terraform-managed AWS configuration, Docker and GitHub Actions container image automation. A separate upgrade aligned the Go toolchain and OpenTelemetry dependencies across 15 modules; Linux builds, module checks, a Docker image build and targeted PostgreSQL regression tests verified the change.
+
+Evidence: [Release integration](https://github.com/YAHsaveme/Livento-API/pull/217) and [Toolchain upgrade](https://github.com/YAHsaveme/Livento-API/pull/216). These are integration contributions; production cluster administration and remediation of all IaC findings are not claimed.
+
+## Reporting and data consistency
+
+I contributed to historical PostgreSQL migration replay covering 21 reporting projections. Local fixed-budget benchmarks recorded 2.17 seconds for revenue and 0.54 seconds for funnel reporting. These are not production latency or a measured before/after improvement.
+
+Evidence: [Historical projection verification](https://github.com/YAHsaveme/Livento-API/pull/224).
 
 ## Platform administration
 
@@ -56,7 +71,7 @@ flowchart LR
 
 The control API coordinates session lifecycle and provider operations. The media follows a separate path rather than passing through the control API. That distinction matters when reasoning about readiness, retries and whether a user is actually receiving media.
 
-Some self-hosted and live-media paths remain under development. The [public repository](https://github.com/YAHsaveme/ai-livestream-commerce-vn) describes these boundaries.
+Some self-hosted and live-media paths remain under development. The [public repository](https://github.com/justHman/ai-livestream-commerce-vn) describes these boundaries.
 
 ## Verification notes
 

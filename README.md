@@ -1,93 +1,74 @@
-<p align="center"><img src="assets/hero.webp" width="100%" alt="Do Viet Hoang — Software Engineer, co-founder at LIVENTO"></p>
+<p align="center"><img src="assets/engineering-hero.svg" width="100%" alt="Do Viet Hoang — Software Engineer, Co-founder at LIVENTO. Backend, distributed systems and infrastructure."></p>
 
-<p align="center">
-  <a href="#selected-work">Work</a> &nbsp;·&nbsp;
-  <a href="#technical-background">Technology</a> &nbsp;·&nbsp;
-  <a href="#experience">Experience</a> &nbsp;·&nbsp;
-  <a href="https://github.com/YAHsaveme?tab=repositories">Repositories</a>
-</p>
+# Do Viet Hoang
 
-I'm a software engineering student at FPT University and a co-founder of LIVENTO, an AI live commerce product based in Vietnam.
+**Software Engineer · Co-founder at LIVENTO**<br>
+Backend Engineering / Distributed Systems / Infrastructure
 
-At LIVENTO, I work on the merchant studio, administrative tools and the services that coordinate livestream sessions with our AI runtime. I'm interested in backend engineering, databases and distributed systems, particularly the problems that arise when several services need to agree on application state.
+I'm a Software Engineering student at FPT University and a co-founder of [LIVENTO](https://studio.livento.id.vn/studio). I work across backend services, distributed session orchestration, data integrity and release integration. My focus is making systems reliable when requests fail, retries overlap or data needs to remain consistent.
+
+Ho Chi Minh City, Vietnam · Expected graduation: March 2027<br>
+[Email](mailto:doviethoang.tech@gmail.com) · [Repositories](https://github.com/YAHsaveme?tab=repositories) · [Selected work](#selected-work) · [Engineering highlights](#engineering-highlights)
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="LIVENTO.md"><img src="assets/livento.webp" width="100%" alt="LIVENTO — illustrative dashboard artwork"></a>
-<strong>LIVENTO</strong><br>
-Co-founder / Engineering<br><br>
-An AI live commerce platform for merchants. My work covers platform analytics, session orchestration and the web applications that support those workflows.<br><br>
-<a href="LIVENTO.md">Engineering case study</a> · <a href="https://studio.livento.id.vn/studio">Product</a>
-</td>
-<td width="50%" valign="top">
-<a href="LONGEVITY.md"><img src="assets/diet.webp" width="100%" alt="Longevity Diet — conceptual service diagram"></a>
-<strong>Longevity Diet Companion</strong><br>
-Full-stack engineering / University project<br><br>
-A distributed .NET application for meal planning and wellness tracking, with an emphasis on identity and data integrity.<br><br>
-<a href="LONGEVITY.md">Engineering case study</a> · <a href="https://github.com/YAHsaveme/FPTUSE_LongevityDiet">Source</a>
-</td>
-</tr>
-</table>
-
-<sub>Project covers are conceptual illustrations; any displayed interface metrics are fictional and do not represent live product performance.</sub>
+<a href="LIVENTO.md"><img src="assets/engineering-livento.svg" width="100%" alt="LIVENTO: conceptual service orchestration and release pipeline."></a>
 
 ### LIVENTO
 
-**Platform administration.** I worked on Admin V2, connecting revenue, transaction, merchant and operational data to the administrative interface. The interface distinguishes an unavailable metric from a measured zero. I also worked on pagination, date filters, request ordering and isolation between operator and merchant sessions.
+**Co-founder, Software Architecture & Engineering** · 2026–Present
 
-**Session orchestration.** On the backend, I contributed to Go services for approved speech, runtime readiness and identity-bound start commands. A controlled integration test exercised a lost HTTP response: retrying with the same command identity scheduled one opening, not two.
+AI live commerce platform with Go backend services, Python AI runtime, React/TypeScript Studio and platform administration. My contributions focus on session orchestration, platform analytics and release integration.
 
-**Product delivery.** My frontend work includes mobile-first Studio changes, the LIVO assistant and administrative navigation. The navigation redesign retained 23 existing admin views, their routes and permissions. The work also required keeping existing checkout behavior compatible with the backend.
+[Engineering case study](LIVENTO.md) · [Backend](https://github.com/YAHsaveme/Livento-API) · [Frontend](https://github.com/YAHsaveme/Livento-Web) · [AI runtime](https://github.com/justHman/ai-livestream-commerce-vn) · [Product](https://studio.livento.id.vn/studio)
 
-| Selected change | Recorded QA result |
-| :--- | :--- |
-| Admin V2 | 279/279 visual scenarios |
-| Autonomous session start | 48/48 hosted CI jobs |
-| Admin navigation redesign | 425/425 visual scenarios |
-
-These are team QA results documented in selected merged PRs, not production performance metrics. The commercial repositories are private; the public [AI runtime repository](https://github.com/YAHsaveme/ai-livestream-commerce-vn) documents part of the underlying architecture.
-
-[More about my work at LIVENTO](LIVENTO.md)
+<a href="LONGEVITY.md"><img src="assets/engineering-longevity.svg" width="100%" alt="Longevity Diet Companion: conceptual .NET service integration, identity, catalog and local deployment."></a>
 
 ### Longevity Diet Companion
 
-My primary responsibility was identity, profile and onboarding, together with integration quality. I also worked on catalog administration and historical data retention.
+**Full-stack Developer** · University team project · 2026
 
-The catalog work preserves recipe composition history when ingredient associations are archived and allows archived associations to be restored without exposing them in normal reads. [PR #84](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/84) documents 233 passing .NET tests for the corresponding change, including archive/restore and immutability checks.
+Distributed .NET application for meal planning and wellness tracking. I owned identity, profile and onboarding workflows and contributed to catalog history, data integrity and service integration.
 
-[Technical case study](LONGEVITY.md) · [Public repository](https://github.com/YAHsaveme/FPTUSE_LongevityDiet)
+[Engineering case study](LONGEVITY.md) · [Source and architecture](https://github.com/YAHsaveme/FPTUSE_LongevityDiet)
 
-<img src="assets/divider.webp" width="100%" alt="">
+<sub>Diagrams are conceptual engineering illustrations, not production dashboards or live telemetry.</sub>
+
+## Engineering highlights
+
+| Area | Contribution and outcome | Evidence |
+| :--- | :--- | :--- |
+| Distributed systems | Coordinated retry-safe Go/Python startup with readiness checks and deterministic command IDs. A controlled lost-response retry scheduled exactly one opening. | [Session orchestration](https://github.com/YAHsaveme/Livento-API/pull/12) |
+| Release engineering | Coordinated Terraform/AWS and GitHub Actions container image automation integration; verified Go/OpenTelemetry upgrades across **15 modules** on Linux. | [Release integration](https://github.com/YAHsaveme/Livento-API/pull/217) · [Toolchain update](https://github.com/YAHsaveme/Livento-API/pull/216) |
+| Data engineering | Helped validate **21 reporting projections** through PostgreSQL migration replay. Local revenue and funnel benchmarks completed in **2.17s** and **0.54s**, respectively. | [Migration replay](https://github.com/YAHsaveme/Livento-API/pull/224) |
+| Product engineering | Integrated analytics APIs and coordinated navigation changes preserving **23 administrative views** and their permissions. | [Analytics](https://github.com/YAHsaveme/Livento-Web/pull/68) · [Navigation](https://github.com/YAHsaveme/Livento-Web/pull/188) |
+| Application security | Isolated login and JWT refresh limits and verified rejection of revoked token replay. | [Session security](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/83) |
+| Data integrity | Contributed to EF Core archive/restore and append-only recipe revisions, preserving historical composition records. | [Catalog history](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/84) |
+
+<sub>Selected merged contributions under YAHsaveme. Technical results reflect documented test environments and team changes; local benchmarks are not production latency.</sub>
 
 ## Technical background
 
-<img src="assets/toolkit.webp" width="100%" alt="Go, C#, Python, TypeScript, SQL, Docker, React and Git">
-
-| Area | Tools and concepts I've worked with |
+| Area | Technologies and concepts |
 | :--- | :--- |
-| Backend | Go, C#, ASP.NET Core, Python, FastAPI, REST, gRPC, WebSockets |
-| Data | SQL Server, PostgreSQL, EF Core, Redis Streams, RabbitMQ |
-| Frontend | TypeScript, JavaScript, React, Next.js, Vite |
-| Real-time AI | LLM/TTS/avatar integration, LiveKit, WebRTC |
-| Delivery | Git, GitHub Actions, Docker Compose, Playwright, unit and integration testing |
+| Languages | Go, C#, TypeScript, JavaScript, SQL; Java (coursework) |
+| Systems | Distributed systems, microservices, REST APIs, gRPC, OpenAPI, OOP, idempotency |
+| Backend & data | ASP.NET Core, EF Core, PostgreSQL, SQL Server, Redis Streams |
+| Infrastructure & quality | Docker, Docker Compose, Linux builds, Git, GitHub Actions (CI/CD), Terraform integration, migration validation, integration testing, debugging |
+| Frontend | React, TypeScript |
+| Project stack exposure | Python/FastAPI, AWS ECS, Kubernetes configuration, Kafka, ClickHouse, MinIO, LiveKit/WebRTC |
 
 ## Experience
 
-**LIVENTO · Co-founder / Engineering** — 2026
+**LIVENTO — Co-founder, Software Architecture & Engineering** · 2026–Present<br>
+Product engineering, distributed service integration, analytics, reliability and release coordination.
 
-Product development and integration across the web, commerce backend and AI runtime.
+**FPT Software — Software Engineering Intern** · Jan–May 2026<br>
+Developed React/TypeScript interfaces for a coffee franchise management system, integrated REST APIs and troubleshot integration issues within an Agile Scrum team.
 
-**FPT Software Academy · Software Development Intern**
+**FPT University — Bachelor's Degree in Software Engineering** · Expected March 2027<br>
+Data structures and algorithms, operating systems, computer architecture, databases, object-oriented programming and networking.
 
-Worked with an Agile/Scrum team on a coffee franchise management project. My work involved React, TypeScript and integration with backend services.
+---
 
-**FPT University · Software Engineering**
-
-Coursework and team projects in application development, databases and distributed systems.
-
-<img src="assets/divider.webp" width="100%" alt="">
-
-<sub>Do Viet Hoang · Ho Chi Minh City, Vietnam · <a href="https://github.com/YAHsaveme">GitHub</a></sub>
+[Explore LIVENTO](LIVENTO.md) · [Explore Longevity Diet](LONGEVITY.md) · [Email](mailto:doviethoang.tech@gmail.com)
