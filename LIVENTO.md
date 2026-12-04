@@ -1,6 +1,6 @@
 # LIVENTO
 
-**Co-founder, Software Architecture & Engineering · 2026–Present**
+**Co-founder, Software Architecture & Engineering · Jun 2026–Present**
 
 [Profile](README.md) · [Product](https://studio.livento.id.vn/studio) · [Public AI runtime](https://github.com/justHman/ai-livestream-commerce-vn)
 
