@@ -26,6 +26,10 @@ I contributed to an archive-and-restore approach, using EF Core query filters fo
 
 [PR #84](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/84) records 233 passing .NET tests, including archive, restore and immutability checks. [PR #85](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/85) adds a paginated, read-only administration view for the history.
 
+## Account administration
+
+I contributed to role-restricted member management, soft disable/enable, session revocation and append-only audit records. [Evidence](https://github.com/YAHsaveme/FPTUSE_LongevityDiet/pull/87).
+
 ## System design
 
 The project uses ASP.NET Core, React/TypeScript, EF Core and SQL Server, with gRPC, Redis Streams, optional RabbitMQ and Docker Compose. I worked on integration consistency and architecture documentation with the team.
