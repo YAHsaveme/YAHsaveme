@@ -11,7 +11,7 @@ I'm a Software Engineering student at FPT University and a co-founder of [LIVENT
 
 Ho Chi Minh City, Vietnam · Expected graduation: March 2027
 
-[Email](mailto:doviethoang.tech@gmail.com) · [Engineering review guide](REVIEW.md) · [Engineering highlights](#engineering-highlights) · [Selected work](#selected-work) · [Experience](#experience) · [Repositories](https://github.com/YAHsaveme?tab=repositories)
+[Email](mailto:doviethoang.tech@gmail.com) · [LinkedIn](https://www.linkedin.com/in/do-viet-hoang-419448454/) · [Engineering review guide](REVIEW.md) · [Engineering highlights](#engineering-highlights) · [Selected work](#selected-work) · [Experience](#experience) · [Repositories](https://github.com/YAHsaveme?tab=repositories)
 
 ## Engineering highlights
 
@@ -28,11 +28,11 @@ Ho Chi Minh City, Vietnam · Expected graduation: March 2027
 
 <a href="LIVENTO.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-livento-still.svg"><img src="assets/engineering-livento.svg" width="100%" alt="Conceptual LIVENTO service orchestration and release pipeline."></picture></a>
 
-**Co-founder, Software Architecture & Engineering** · 2026–Present
+**Co-founder, Software Architecture & Engineering** · Jun 2026–Present
 
 AI live commerce platform with Go backend services, Python AI runtime and React/TypeScript applications. My responsibilities include distributed session orchestration, platform analytics, integration and release verification.
 
-[Engineering case study](LIVENTO.md) · [Live product](https://studio.livento.id.vn/studio) · [Product demo video](https://github.com/user-attachments/assets/75063e54-f866-46cd-b660-d720fcaa2b71)
+[Engineering case study](LIVENTO.md) · [Product website](https://studio.livento.id.vn/) · [Merchant Studio](https://studio.livento.id.vn/studio) · [Product demo video](https://github.com/user-attachments/assets/75063e54-f866-46cd-b660-d720fcaa2b71)
 
 [Go backend](https://github.com/YAHsaveme/Livento-API) · [Web frontend](https://github.com/YAHsaveme/Livento-Web) · [AI runtime](https://github.com/justHman/ai-livestream-commerce-vn)
 
@@ -64,7 +64,7 @@ Distributed .NET application for meal planning and wellness tracking. I owned id
 
 ## Experience
 
-**LIVENTO — Co-founder, Software Architecture & Engineering** · 2026–Present
+**LIVENTO — Co-founder, Software Architecture & Engineering** · Jun 2026–Present
 
 Product development, service integration, platform analytics, reliability and release coordination.
 
