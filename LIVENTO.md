@@ -1,6 +1,6 @@
 # LIVENTO
 
-**Co-founder / Software Engineering · 2026**
+**Co-founder, Software Architecture & Engineering · 2026–Present**
 
 [Profile](README.md) · [Product](https://studio.livento.id.vn/studio) · [Public AI runtime](https://github.com/justHman/ai-livestream-commerce-vn)
 
@@ -47,7 +47,7 @@ I contributed to the Go integration services for approved speech, session readin
 
 A controlled integration test deliberately lost the first HTTP response. The retry had to reuse the same command identity, and the runtime had to schedule exactly one opening. The test covered delayed first-live evidence too, although it did not establish actual Facebook viewer receipt.
 
-API PR #12 recorded 48/48 successful hosted CI jobs. Related work in API PRs #11 and #24 addressed approved-speech binding and Facebook session lifecycle guards.
+[API session orchestration](https://github.com/YAHsaveme/Livento-API/pull/12) and [runtime integration](https://github.com/justHman/ai-livestream-commerce-vn/pull/66) document the controlled verification.
 
 ## Merchant studio and compatibility
 
