@@ -9,7 +9,7 @@ LIVENTO helps merchants prepare and operate AI-hosted livestreams. The work I've
 The public commerce repositories are available as [Backend](https://github.com/YAHsaveme/Livento-API), [Frontend](https://github.com/YAHsaveme/Livento-Web) and [AI Runtime](https://github.com/justHman/ai-livestream-commerce-vn). This page describes selected contributions without publishing merchant records or internal configuration.
 
 
-![Conceptual LIVENTO service orchestration](assets/engineering-livento.svg)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-livento-still.svg"><img src="assets/engineering-livento.svg" width="100%" alt="Conceptual LIVENTO service orchestration"></picture>
 
 ## Infrastructure and release integration
 

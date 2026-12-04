@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/engineering-hero.svg" width="100%" alt="Do Viet Hoang — Software Engineer and Co-founder at LIVENTO. Backend, distributed systems and infrastructure engineering.">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-hero-still.svg"><img src="assets/engineering-hero.svg" width="100%" alt="Do Viet Hoang — Software Engineer and Co-founder at LIVENTO. Backend, distributed systems and infrastructure engineering."></picture>
 </p>
 
 # Do Viet Hoang
@@ -26,7 +26,7 @@ Ho Chi Minh City, Vietnam · Expected graduation: March 2027
 
 ### LIVENTO
 
-<a href="LIVENTO.md"><img src="assets/engineering-livento.svg" width="100%" alt="Conceptual LIVENTO service orchestration and release pipeline."></a>
+<a href="LIVENTO.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-livento-still.svg"><img src="assets/engineering-livento.svg" width="100%" alt="Conceptual LIVENTO service orchestration and release pipeline."></picture></a>
 
 **Co-founder, Software Architecture & Engineering** · 2026–Present
 
@@ -38,7 +38,7 @@ AI live commerce platform with Go backend services, Python AI runtime and React/
 
 ### Longevity Diet Companion
 
-<a href="LONGEVITY.md"><img src="assets/engineering-longevity.svg" width="100%" alt="Conceptual .NET service integration, identity, catalog and local deployment."></a>
+<a href="LONGEVITY.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-longevity-still.svg"><img src="assets/engineering-longevity.svg" width="100%" alt="Conceptual .NET service integration, identity, catalog and local deployment."></picture></a>
 
 **Full-stack Developer** · University team project · 2026
 

@@ -6,7 +6,7 @@
 
 Longevity Diet Companion is a distributed .NET application for meal planning, dietary preferences, allergy-aware recommendations and wellness tracking. My primary responsibilities were identity, profile and onboarding, integration quality and architectural consistency. I also contributed to catalog administration.
 
-![Conceptual Longevity Diet service integration](assets/engineering-longevity.svg)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-longevity-still.svg"><img src="assets/engineering-longevity.svg" width="100%" alt="Conceptual Longevity Diet service integration"></picture>
 
 ## Session security
 
